@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#00D9A5</color>
+    <color name="primary_dark">#00B386</color>
+    <color name="primary_light">#33E3BA</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#0F1419</color>
+    <color name="surface">#1A2027</color>
+    
+    <!-- Card Colors -->
+    <color name="card_active">#0D2E26</color>
+    <color name="card_inactive">#1A2027</color>
+    <color name="card_info">#1E252D</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8899A6</color>
+    <color name="text_tertiary">#536471</color>
+    
+    <!-- Status Colors -->
+    <color name="status_active">#00D9A5</color>
+    <color name="status_inactive">#F45D48</color>
+    
+    <!-- Switch Colors -->
+    <color name="switch_thumb">#FFFFFF</color>
+    <color name="switch_track">#00D9A5</color>
+    <color name="switch_track_off">#536471</color>
+    
+    <!-- Info Colors -->
+    <color name="info_icon">#5DA9E9</color>
+    
+    <!-- Accent -->
+    <color name="accent">#FF6B35</color>
+    
+    <!-- Material Colors -->
+    <color name="colorPrimary">#00D9A5</color>
+    <color name="colorPrimaryVariant">#00B386</color>
+    <color name="colorOnPrimary">#000000</color>
+    <color name="colorSecondary">#5DA9E9</color>
+    <color name="colorSecondaryVariant">#3D8BC9</color>
+    <color name="colorOnSecondary">#000000</color>
+</resources>
+
